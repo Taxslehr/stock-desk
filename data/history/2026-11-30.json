@@ -1,0 +1,111 @@
+{
+ "as_of": "2026-11-30",
+ "market": {
+  "regime": "bull",
+  "spy_price": 732.92,
+  "spy_chg_1d": 0.0063,
+  "vix": 21.96
+ },
+ "picks": [
+  {
+   "ticker": "APA",
+   "kind": "long-term",
+   "price": 46.77,
+   "score": 74.0,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "HPE",
+   "kind": "long-term",
+   "price": 44.65,
+   "score": 73.5,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "VLO",
+   "kind": "long-term",
+   "price": 339.65,
+   "score": 73.1,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "ABBV",
+   "kind": "long-term",
+   "price": 291.1,
+   "score": 71.8,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "NEM",
+   "kind": "long-term",
+   "price": 105.56,
+   "score": 70.5,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "ADI",
+   "kind": "long-term",
+   "price": 350.87,
+   "score": 68.7,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "GPN",
+   "kind": "long-term",
+   "price": 94.88,
+   "score": 68.2,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "REGN",
+   "kind": "long-term",
+   "price": 969.6,
+   "score": 67.6,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "DIS",
+   "kind": "short-term",
+   "price": 128.59,
+   "score": 59.2,
+   "setup": "breakout",
+   "entry": 128.59,
+   "stop": 123.66,
+   "target": 138.45
+  },
+  {
+   "ticker": "HAS",
+   "kind": "short-term",
+   "price": 112.06,
+   "score": 63.8,
+   "setup": "pullback",
+   "entry": 112.06,
+   "stop": 107.26,
+   "target": 123.88
+  }
+ ]
+}
