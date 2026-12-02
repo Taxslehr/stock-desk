@@ -1,0 +1,111 @@
+{
+ "as_of": "2026-12-01",
+ "market": {
+  "regime": "bull",
+  "spy_price": 739.05,
+  "spy_chg_1d": 0.0084,
+  "vix": 19.83
+ },
+ "picks": [
+  {
+   "ticker": "SNDK",
+   "kind": "long-term",
+   "price": null,
+   "score": 84.5,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "APA",
+   "kind": "long-term",
+   "price": 47.6,
+   "score": 73.7,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "HPE",
+   "kind": "long-term",
+   "price": 46.67,
+   "score": 73.4,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "VLO",
+   "kind": "long-term",
+   "price": 351.43,
+   "score": 73.1,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "ABBV",
+   "kind": "long-term",
+   "price": 284.83,
+   "score": 72.0,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "NEM",
+   "kind": "long-term",
+   "price": 106.07,
+   "score": 70.2,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "GPN",
+   "kind": "long-term",
+   "price": 93.53,
+   "score": 69.3,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "REGN",
+   "kind": "long-term",
+   "price": 977.83,
+   "score": 68.5,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "BE",
+   "kind": "short-term",
+   "price": 227.22,
+   "score": 52.3,
+   "setup": "breakout",
+   "entry": 227.22,
+   "stop": 213.88,
+   "target": 253.9
+  },
+  {
+   "ticker": "ACN",
+   "kind": "short-term",
+   "price": 227.66,
+   "score": 60.1,
+   "setup": "pullback",
+   "entry": 227.66,
+   "stop": 213.89,
+   "target": 271.76
+  }
+ ]
+}
