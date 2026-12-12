@@ -1,0 +1,111 @@
+{
+ "as_of": "2026-12-11",
+ "market": {
+  "regime": "mixed",
+  "spy_price": 705.29,
+  "spy_chg_1d": 0.0025,
+  "vix": 23.25
+ },
+ "picks": [
+  {
+   "ticker": "APA",
+   "kind": "long-term",
+   "price": 39.98,
+   "score": 75.6,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "VLO",
+   "kind": "long-term",
+   "price": 332.46,
+   "score": 73.4,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "NEM",
+   "kind": "long-term",
+   "price": 108.16,
+   "score": 71.7,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "INCY",
+   "kind": "long-term",
+   "price": 116.58,
+   "score": 69.8,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "ANET",
+   "kind": "long-term",
+   "price": 189.56,
+   "score": 68.8,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "ADI",
+   "kind": "long-term",
+   "price": 338.61,
+   "score": 67.5,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "ABBV",
+   "kind": "long-term",
+   "price": 290.78,
+   "score": 66.6,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "CPAY",
+   "kind": "long-term",
+   "price": 436.07,
+   "score": 66.6,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "SWK",
+   "kind": "short-term",
+   "price": 101.71,
+   "score": 60.4,
+   "setup": "pullback",
+   "entry": 101.71,
+   "stop": 95.87,
+   "target": 115.98
+  },
+  {
+   "ticker": "META",
+   "kind": "short-term",
+   "price": 687.34,
+   "score": 65.1,
+   "setup": "breakout",
+   "entry": 687.34,
+   "stop": 653.22,
+   "target": 755.58
+  }
+ ]
+}
