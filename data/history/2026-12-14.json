@@ -1,0 +1,111 @@
+{
+ "as_of": "2026-12-14",
+ "market": {
+  "regime": "mixed",
+  "spy_price": 697.43,
+  "spy_chg_1d": -0.0111,
+  "vix": 23.7
+ },
+ "picks": [
+  {
+   "ticker": "APA",
+   "kind": "long-term",
+   "price": 39.61,
+   "score": 76.1,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "VLO",
+   "kind": "long-term",
+   "price": 331.09,
+   "score": 73.2,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "INCY",
+   "kind": "long-term",
+   "price": 123.46,
+   "score": 69.9,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "NEM",
+   "kind": "long-term",
+   "price": 103.45,
+   "score": 69.7,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "ANET",
+   "kind": "long-term",
+   "price": 189.23,
+   "score": 68.8,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "GDDY",
+   "kind": "long-term",
+   "price": 102.16,
+   "score": 67.4,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "ABBV",
+   "kind": "long-term",
+   "price": 286.58,
+   "score": 67.0,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "CPAY",
+   "kind": "long-term",
+   "price": 434.78,
+   "score": 66.7,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "GEHC",
+   "kind": "short-term",
+   "price": 76.54,
+   "score": 54.5,
+   "setup": "pullback",
+   "entry": 76.54,
+   "stop": 73.48,
+   "target": 85.32
+  },
+  {
+   "ticker": "MAR",
+   "kind": "short-term",
+   "price": 409.43,
+   "score": 55.3,
+   "setup": "pullback",
+   "entry": 409.43,
+   "stop": 397.25,
+   "target": 435.5
+  }
+ ]
+}
