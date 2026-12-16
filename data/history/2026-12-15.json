@@ -1,0 +1,91 @@
+{
+ "as_of": "2026-12-15",
+ "market": {
+  "regime": "unknown",
+  "spy_price": NaN,
+  "spy_chg_1d": null,
+  "vix": 25.4
+ },
+ "picks": [
+  {
+   "ticker": "SNDK",
+   "kind": "long-term",
+   "price": null,
+   "score": 84.4,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "MU",
+   "kind": "long-term",
+   "price": null,
+   "score": 83.7,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "APA",
+   "kind": "long-term",
+   "price": null,
+   "score": 68.6,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "EOG",
+   "kind": "long-term",
+   "price": null,
+   "score": 66.7,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "VRT",
+   "kind": "long-term",
+   "price": null,
+   "score": 65.5,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "NEM",
+   "kind": "long-term",
+   "price": null,
+   "score": 62.1,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "INCY",
+   "kind": "long-term",
+   "price": null,
+   "score": 61.8,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "CF",
+   "kind": "long-term",
+   "price": null,
+   "score": 60.7,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  }
+ ]
+}
