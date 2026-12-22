@@ -1,0 +1,111 @@
+{
+ "as_of": "2026-12-22",
+ "market": {
+  "regime": "mixed",
+  "spy_price": 725.85,
+  "spy_chg_1d": -0.0077,
+  "vix": 17.78
+ },
+ "picks": [
+  {
+   "ticker": "APA",
+   "kind": "long-term",
+   "price": 41.26,
+   "score": 76.4,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "VLO",
+   "kind": "long-term",
+   "price": 363.61,
+   "score": 73.9,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "NEM",
+   "kind": "long-term",
+   "price": 105.99,
+   "score": 69.8,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "INCY",
+   "kind": "long-term",
+   "price": 115.68,
+   "score": 69.1,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "HPE",
+   "kind": "long-term",
+   "price": 47.81,
+   "score": 68.9,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "MSFT",
+   "kind": "long-term",
+   "price": 456.55,
+   "score": 67.7,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "ABBV",
+   "kind": "long-term",
+   "price": 288.81,
+   "score": 67.0,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "CPAY",
+   "kind": "long-term",
+   "price": 462.46,
+   "score": 66.5,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "HAS",
+   "kind": "short-term",
+   "price": 106.54,
+   "score": 64.7,
+   "setup": "pullback",
+   "entry": 106.54,
+   "stop": 100.41,
+   "target": 120.83
+  },
+  {
+   "ticker": "RCL",
+   "kind": "short-term",
+   "price": 311.58,
+   "score": 57.3,
+   "setup": "pullback",
+   "entry": 311.58,
+   "stop": 295.37,
+   "target": 345.81
+  }
+ ]
+}
