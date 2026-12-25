@@ -2,16 +2,16 @@
  "as_of": "2026-12-24",
  "market": {
   "regime": "bull",
-  "spy_price": 739.23,
-  "spy_chg_1d": 0.0065,
-  "vix": 15.04
+  "spy_price": 740.23,
+  "spy_chg_1d": 0.0079,
+  "vix": 14.82
  },
  "picks": [
   {
    "ticker": "APA",
    "kind": "long-term",
-   "price": 41.98,
-   "score": 76.4,
+   "price": 41.91,
+   "score": 76.5,
    "setup": null,
    "entry": null,
    "stop": null,
@@ -20,7 +20,7 @@
   {
    "ticker": "VLO",
    "kind": "long-term",
-   "price": 366.29,
+   "price": 365.52,
    "score": 73.9,
    "setup": null,
    "entry": null,
@@ -30,7 +30,7 @@
   {
    "ticker": "HPE",
    "kind": "long-term",
-   "price": 51.15,
+   "price": 50.92,
    "score": 70.5,
    "setup": null,
    "entry": null,
@@ -40,7 +40,7 @@
   {
    "ticker": "NEM",
    "kind": "long-term",
-   "price": 108.64,
+   "price": 108.69,
    "score": 69.8,
    "setup": null,
    "entry": null,
@@ -50,8 +50,8 @@
   {
    "ticker": "INCY",
    "kind": "long-term",
-   "price": 114.78,
-   "score": 69.3,
+   "price": 114.94,
+   "score": 69.2,
    "setup": null,
    "entry": null,
    "stop": null,
@@ -60,7 +60,7 @@
   {
    "ticker": "AVGO",
    "kind": "long-term",
-   "price": 398.5,
+   "price": 398.38,
    "score": 67.7,
    "setup": null,
    "entry": null,
@@ -70,7 +70,7 @@
   {
    "ticker": "ROIV",
    "kind": "long-term",
-   "price": 43.52,
+   "price": 43.62,
    "score": 67.4,
    "setup": null,
    "entry": null,
@@ -80,8 +80,8 @@
   {
    "ticker": "CPAY",
    "kind": "long-term",
-   "price": 470.88,
-   "score": 66.5,
+   "price": 470.85,
+   "score": 66.7,
    "setup": null,
    "entry": null,
    "stop": null,
@@ -90,21 +90,21 @@
   {
    "ticker": "HAS",
    "kind": "short-term",
-   "price": 107.97,
-   "score": 65.0,
+   "price": 107.53,
+   "score": 64.9,
    "setup": "pullback",
-   "entry": 107.97,
-   "stop": 101.96,
+   "entry": 107.53,
+   "stop": 101.52,
    "target": 120.83
   },
   {
    "ticker": "ACN",
    "kind": "short-term",
-   "price": 224.74,
-   "score": 58.1,
+   "price": 225.76,
+   "score": 58.4,
    "setup": "pullback",
-   "entry": 224.74,
-   "stop": 209.64,
+   "entry": 225.76,
+   "stop": 210.63,
    "target": 265.05
   }
  ]
