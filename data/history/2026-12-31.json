@@ -1,0 +1,111 @@
+{
+ "as_of": "2026-12-31",
+ "market": {
+  "regime": "mixed",
+  "spy_price": 720.41,
+  "spy_chg_1d": -0.0126,
+  "vix": 18.62
+ },
+ "picks": [
+  {
+   "ticker": "APA",
+   "kind": "long-term",
+   "price": 42.62,
+   "score": 76.7,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "VLO",
+   "kind": "long-term",
+   "price": 378.21,
+   "score": 72.9,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "HPE",
+   "kind": "long-term",
+   "price": 48.32,
+   "score": 70.2,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "INCY",
+   "kind": "long-term",
+   "price": 112.23,
+   "score": 68.5,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "AVGO",
+   "kind": "long-term",
+   "price": 386.82,
+   "score": 68.2,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "ROIV",
+   "kind": "long-term",
+   "price": 42.31,
+   "score": 67.2,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "CPAY",
+   "kind": "long-term",
+   "price": 460.74,
+   "score": 66.6,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "DIS",
+   "kind": "long-term",
+   "price": 132.43,
+   "score": 65.7,
+   "setup": null,
+   "entry": null,
+   "stop": null,
+   "target": null
+  },
+  {
+   "ticker": "HAS",
+   "kind": "short-term",
+   "price": 104.87,
+   "score": 65.2,
+   "setup": "pullback",
+   "entry": 104.87,
+   "stop": 99.52,
+   "target": 120.83
+  },
+  {
+   "ticker": "CLX",
+   "kind": "short-term",
+   "price": 101.36,
+   "score": 48.8,
+   "setup": "pullback",
+   "entry": 101.36,
+   "stop": 97.23,
+   "target": 115.67
+  }
+ ]
+}
