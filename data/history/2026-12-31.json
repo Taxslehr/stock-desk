@@ -2,26 +2,26 @@
  "as_of": "2026-12-31",
  "market": {
   "regime": "mixed",
-  "spy_price": 720.41,
-  "spy_chg_1d": -0.0126,
-  "vix": 18.62
+  "spy_price": 723.41,
+  "spy_chg_1d": -0.0085,
+  "vix": 17.69
  },
  "picks": [
   {
    "ticker": "APA",
    "kind": "long-term",
-   "price": 42.62,
-   "score": 76.7,
+   "price": 42.64,
+   "score": 77.0,
    "setup": null,
    "entry": null,
    "stop": null,
    "target": null
   },
   {
-   "ticker": "VLO",
+   "ticker": "EOG",
    "kind": "long-term",
-   "price": 378.21,
-   "score": 72.9,
+   "price": 149.2,
+   "score": 72.5,
    "setup": null,
    "entry": null,
    "stop": null,
@@ -30,8 +30,8 @@
   {
    "ticker": "HPE",
    "kind": "long-term",
-   "price": 48.32,
-   "score": 70.2,
+   "price": 48.69,
+   "score": 70.1,
    "setup": null,
    "entry": null,
    "stop": null,
@@ -40,8 +40,8 @@
   {
    "ticker": "INCY",
    "kind": "long-term",
-   "price": 112.23,
-   "score": 68.5,
+   "price": 112.74,
+   "score": 68.4,
    "setup": null,
    "entry": null,
    "stop": null,
@@ -50,8 +50,8 @@
   {
    "ticker": "AVGO",
    "kind": "long-term",
-   "price": 386.82,
-   "score": 68.2,
+   "price": 386.85,
+   "score": 68.1,
    "setup": null,
    "entry": null,
    "stop": null,
@@ -60,7 +60,7 @@
   {
    "ticker": "ROIV",
    "kind": "long-term",
-   "price": 42.31,
+   "price": 42.75,
    "score": 67.2,
    "setup": null,
    "entry": null,
@@ -70,18 +70,18 @@
   {
    "ticker": "CPAY",
    "kind": "long-term",
-   "price": 460.74,
-   "score": 66.6,
+   "price": 461.87,
+   "score": 66.5,
    "setup": null,
    "entry": null,
    "stop": null,
    "target": null
   },
   {
-   "ticker": "DIS",
+   "ticker": "NEM",
    "kind": "long-term",
-   "price": 132.43,
-   "score": 65.7,
+   "price": 105.95,
+   "score": 65.9,
    "setup": null,
    "entry": null,
    "stop": null,
@@ -90,21 +90,21 @@
   {
    "ticker": "HAS",
    "kind": "short-term",
-   "price": 104.87,
-   "score": 65.2,
+   "price": 105.58,
+   "score": 65.0,
    "setup": "pullback",
-   "entry": 104.87,
-   "stop": 99.52,
+   "entry": 105.58,
+   "stop": 100.12,
    "target": 120.83
   },
   {
    "ticker": "CLX",
    "kind": "short-term",
-   "price": 101.36,
-   "score": 48.8,
+   "price": 101.58,
+   "score": 48.7,
    "setup": "pullback",
-   "entry": 101.36,
-   "stop": 97.23,
+   "entry": 101.58,
+   "stop": 97.45,
    "target": 115.67
   }
  ]
